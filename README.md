@@ -2,6 +2,8 @@
 
 A cloneable starter repository for building cross-platform **[Runecall](https://github.com/nerhZ/Runecall)** plugins in Rust, pre-wired with a 4-platform GitHub Actions release workflow (`windows-x86_64`, `windows-aarch64`, `linux-x86_64`, `linux-aarch64`).
 
+[![Use this template](.github/assets/use-this-template.svg)](https://github.com/nerhZ/Runecall-Plugin-Template/generate)
+
 ## Quick Start
 
 1. **Create your repo:** Click the green **Use this template** button on GitHub (or clone this repo directly).
