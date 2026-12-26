@@ -1,0 +1,42 @@
+id = "my-plugin"
+name = "My Plugin"
+version = "0.1.0"
+protocol = 1
+description = "Starter template plugin for Runecall."
+author = "Your Name"
+homepage = "https://github.com/you/runecall-my-plugin"
+icon = "assets/icon.svg"
+
+# Points to local build outputs for Dev Folder testing.
+# .github/workflows/release.yml rewrites these to root filenames in release zips.
+[executable]
+windows = "target/release/runecall-my-plugin.exe"
+linux = "target/release/runecall-my-plugin"
+
+[[commands]]
+id = "browse"
+title = "My Plugin"
+subtitle = "Browse sample items from the starter plugin"
+mode = "view"
+keyword = "mp"
+keywords = ["template", "sample", "starter"]
+placeholder = "Filter sample items..."
+# Optional default global summon hotkey (users can override or clear it in Settings -> Plugins):
+# default_hotkey = "Alt+M"
+
+[[preferences]]
+key = "greeting"
+title = "Greeting Prefix"
+description = "Optional prefix shown in the ping toast"
+kind = "text"
+required = false
+default = "Hello"
+
+[permissions]
+clipboard = true
+open_uri = ["https"]
+# Additional host-enforced permissions you can request if needed:
+# network = ["api.example.com"]
+# oauth = ["example"]
+# fs_read = ["~/Documents"]
+# registry_read = ["HKCU\\Software\\Example"]

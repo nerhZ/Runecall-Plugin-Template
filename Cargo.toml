@@ -1,0 +1,10 @@
+[package]
+name = "runecall-my-plugin"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Starter template for building cross-platform Runecall plugins"
+
+[dependencies]
+runecall-plugin-sdk = { git = "https://github.com/nerhZ/Runecall.git", tag = "v0.14.0" }
+serde_json = "1"
